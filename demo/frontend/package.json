@@ -34,8 +34,8 @@
   "private": true,
   "proxy": "https://maplibre.org",
   "scripts": {
-    "build": "tsc && vite build",
-    "dev": "vite --port 8080 --host",
+    "build": "node init && tsc && vite build",
+    "dev": "node init && vite --port 8080 --host",
     "format": "biome check --write",
     "lint": "biome lint --write",
     "preview": "vite preview --port 8080 --host",

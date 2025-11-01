@@ -9,9 +9,7 @@
 .aider*
 .aws-sam/
 .DS_Store
-.env.local
 .idea/
-.vscode/
 cache.sqlite*
 config.yml
 coverage
@@ -27,3 +25,4 @@ tsconfig.tsbuildinfo
 ####
 #### Above content must match .dockerignore ####
 ####
+config.bat
